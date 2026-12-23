@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "thvs1dIsjCI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mark\\Desktop\\PipeFlangePlugin\\Wrapper\\Wrapper.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mark\\.nuget\\packages\\stylecop.analyzers\\1.1.118\\stylecop.analyzers.1.1.118.nupkg.sha512"
+  ],
+  "logs": []
+}
